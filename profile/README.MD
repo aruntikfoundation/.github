@@ -8,7 +8,7 @@ Ans. Because Making respins is good idea i could use good names and more
 
 Which Base my respins and distro would based on?
 Ans. here is 
-##. Arch
+## Arch
 
 ## Debian Stable And testing unstable.
 
