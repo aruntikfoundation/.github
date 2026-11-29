@@ -25,3 +25,5 @@ Ans. here is
 If you notice why chakra linux logo? Ans. Because chakra died in **2021** the logo is free so i use it so i had no connection to chakra
 
 ## Ubuntu LTS and Interim
+
+Also there is Debian gnu hurd base 
